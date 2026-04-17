@@ -35,7 +35,8 @@ export default async function handler(req, res) {
       media_url: mediaUrl,
       chat_id: message.chat?.id,
       message_id: message.message_id,
-      media_group_id: message.media_group_id
+      media_group_id: message.media_group_id,
+      raw_data: message
     });
 
     return res.status(200).send('OK');
